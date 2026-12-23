@@ -1,0 +1,63 @@
+{
+  "name": "@local/dsh-smooth",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "可选、可逆地减少 DSH 运行中文字的装饰性闪烁，默认关闭。",
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/schemastery": "~3.20.1"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/zh.json",
+    "README.md",
+    "icon.svg",
+    "test/client.test.js"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-plugin-manager",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-settings"
+      ]
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/camik86/dsh-smooth.git"
+  },
+  "homepage": "https://github.com/camik86/dsh-smooth#readme",
+  "bugs": {
+    "url": "https://github.com/camik86/dsh-smooth/issues"
+  },
+  "keywords": [
+    "dsh-plugin",
+    "dsh-bundle",
+    "deepseek-harness",
+    "animation",
+    "shimmer",
+    "reduce-motion",
+    "ui"
+  ]
+}

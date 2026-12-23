@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Running-text shimmer reduction",
+    "description": "In Plugins > Running-text shimmer reduction, toggle Reduce running-text shimmer. Off by default; changes save automatically. Only the moving highlight is hidden. Text, status and controls stay intact. Turn off to restore system behavior. On-demand diagnostics return settings and animation counts, not chat text. Not a fix for layout loops or crashes."
+  }
+}
