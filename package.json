@@ -1,6 +1,6 @@
 {
-  "name": "@local/dsh-smooth",
-  "version": "0.1.0",
+  "name": "dsh-astra-smooth",
+  "version": "0.2.0",
   "type": "module",
   "description": "可选、可逆地减少 DSH 运行中文字的装饰性闪烁，默认关闭。",
   "engines": {
@@ -45,11 +45,11 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/camik86/dsh-smooth.git"
+    "url": "https://github.com/camik86/dsh-astra-smooth.git"
   },
-  "homepage": "https://github.com/camik86/dsh-smooth#readme",
+  "homepage": "https://github.com/camik86/dsh-astra-smooth#readme",
   "bugs": {
-    "url": "https://github.com/camik86/dsh-smooth/issues"
+    "url": "https://github.com/camik86/dsh-astra-smooth/issues"
   },
   "keywords": [
     "dsh-plugin",

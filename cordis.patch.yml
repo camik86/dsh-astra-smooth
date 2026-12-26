@@ -1,5 +1,5 @@
 - insert:
     - id: dsh-smooth
-      name: '@local/dsh-smooth'
+      name: dsh-astra-smooth
       config:
         enabled: false

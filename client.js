@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@local/dsh-smooth',
+  id: 'dsh-astra-smooth',
   factory(require) {
     const React = require('react')
     const h = React.createElement
@@ -236,7 +236,7 @@ window.__ModuleLoader__.load({
         })
         ctx.slots.inject('plugins.bundle.config', () => ctx.slots.register({
           name: 'plugins.bundle.config',
-          key: '@local/dsh-smooth',
+          key: 'dsh-astra-smooth',
           locale: NS,
         }, renderConfig))
       },

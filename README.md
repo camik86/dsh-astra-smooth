@@ -1,8 +1,10 @@
-# 顺滑 · dsh-smooth
+# 顺滑 · dsh-astra-smooth
 
 一个可选的、可逆的 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 客户端降噪插件：减少运行中文字上的装饰性闪烁，让阅读更安静。**默认关闭**，需要手动开启。
 
 > 社区插件，不是 DeepSeek 官方产品。
+>
+> 从 v0.2.0 起本项目改名为 `dsh-astra-smooth`（原名 `dsh-smooth`）。
 
 ## 功能
 
@@ -14,13 +16,13 @@
 ## 安装
 
 ```text
-plugin_manager install_bundle github:camik86/dsh-smooth
+plugin_manager install_bundle github:camik86/dsh-astra-smooth
 ```
 
 或：
 
 ```bash
-dsh plugin --profile desktop add github:camik86/dsh-smooth
+dsh plugin --profile desktop add github:camik86/dsh-astra-smooth
 ```
 
 安装后进入**插件管理 → 顺滑 → 减少运行文字闪动**并打开。

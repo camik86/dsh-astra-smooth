@@ -55,7 +55,7 @@ test('registers one persistent overlay and one localized bundle config view', ()
   const { slots, locales } = setup()
   assert.deepEqual(slots.map(({ options }) => [options.name, options.id, options.key]), [
     ['shell.overlay', 'dsh-smooth-running-text', undefined],
-    ['plugins.bundle.config', undefined, '@local/dsh-smooth'],
+    ['plugins.bundle.config', undefined, 'dsh-astra-smooth'],
   ])
   assert.deepEqual(locales.map(([ns, locale]) => [ns, locale]), [['dshSmooth', 'en'], ['dshSmooth', 'zh']])
 })
