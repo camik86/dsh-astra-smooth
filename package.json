@@ -1,10 +1,10 @@
 {
   "name": "dsh-astra-smooth",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "description": "可选、可逆地减少 DSH 运行中文字的装饰性闪烁，默认关闭。",
   "engines": {
-    "dsh": "^0.3.0-rc.4"
+    "dsh": ">=0.3.0-rc.1 <0.5.0-0"
   },
   "peerDependencies": {
     "@deepseek-ai/schemastery": "~3.20.1"

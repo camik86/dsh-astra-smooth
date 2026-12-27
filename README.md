@@ -29,7 +29,7 @@ dsh plugin --profile desktop add github:camik86/dsh-astra-smooth
 
 ## 兼容性
 
-针对 DSH Desktop/Web 0.3.0-rc.4 的界面类名实现；DSH 升级后装饰元素的结构变化可能使规则失效。
+针对 DSH Desktop/Web 0.3.0-rc.4 的界面类名实现，并已在 DSH 0.4.0-rc.1 上验证可加载（`engines.dsh`: `>=0.3.0-rc.1 <0.5.0-0`）；DSH 升级后装饰元素的结构变化可能使规则失效。
 
 ## 测试
 
