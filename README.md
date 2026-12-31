@@ -1,4 +1,4 @@
-# 顺滑 · dsh-astra-smooth
+# 减少运行文字动画 · dsh-astra-smooth
 
 一个可选的、可逆的 [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) 客户端降噪插件：减少运行中文字上的装饰性闪烁，让阅读更安静。**默认关闭**，需要手动开启。
 
